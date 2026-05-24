@@ -1,0 +1,32 @@
+Customer support logs:
+
+User: john.doe@gmail.com
+ALU student: akram.ndushabandi@alueducation.com
+Alumni: jane2024@alumni.alueducation.com
+SI Email: support.team@si.alueducation.com
+
+Bad emails:
+hack@@gmail..com
+admin@fake-site
+<script>alert('xss')</script>
+
+Payments:
+Visa: 4532 1488 0343 6467
+Mastercard: 5555-4444-3333-1111
+Fake card: 1234 5678 9999
+
+URLs:
+https://openai.com
+http://example.org/path
+malicious javascript:alert('hack')
+
+Phones:
++250 788 123 456
+(202) 555-0173
+123-abc-9999
+
+Extra text:
+Meeting at 14:30 and backup meeting at 7:45 PM.
+
+
+

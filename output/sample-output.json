@@ -1,0 +1,29 @@
+{
+    "emails": [
+        "john.doe@gmail.com",
+        "akram.ndushabandi@alueducation.com",
+        "jane2024@alumni.alueducation.com",
+        "support.team@si.alueducation.com"
+    ],
+    "alu_official_emails": [
+        "akram.ndushabandi@alueducation.com"
+    ],
+    "alu_alumni_emails": [
+        "jane2024@alumni.alueducation.com"
+    ],
+    "alu_si_emails": [
+        "support.team@si.alueducation.com"
+    ],
+    "credit_cards": [
+        "**** **** **** 6467",
+        "**** **** **** 1111"
+    ],
+    "urls": [
+        "https://openai.com",
+        "http://example.org/path"
+    ],
+    "phone_numbers": [
+        "+250 788 123 456",
+        "(202) 555-0173"
+    ]
+}
